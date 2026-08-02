@@ -1,0 +1,23 @@
+game_no,date,opponent,opp_rank,home_away,event,result,overtime,goals_for,goals_against,goals,assists,points,shots,shot_pct,sog,sog_pct,ground_balls,turnovers,caused_turnovers,draw_controls
+1,2024-02-10,Northwestern,1,Away,Regular,L,N,15,18,15,7,22,28,0.536,22,0.786,12,14,12,13
+2,2024-02-14,Army,18,Home,Regular,W,N,18,7,18,13,31,31,0.581,23,0.742,12,15,8,16
+3,2024-02-17,Maryland,9,Home,Regular,L,Y,8,9,8,3,11,24,0.333,17,0.708,17,12,8,12
+4,2024-02-24,Notre Dame,2,Away,Regular,W,N,16,14,16,7,23,25,0.64,20,0.8,14,13,12,18
+5,2024-03-02,Duke,,Home,Regular,W,N,15,8,15,6,21,35,0.429,26,0.743,21,17,16,20
+6,2024-03-05,Stony Brook,12,Home,Regular,L,Y,12,13,12,7,19,27,0.444,16,0.593,13,14,10,14
+7,2024-03-09,Virginia Tech,,Away,Regular,W,N,15,5,15,4,19,32,0.469,26,0.813,16,19,11,13
+8,2024-03-16,North Carolina,9,Home,Regular,W,N,20,5,20,12,32,38,0.526,27,0.711,18,11,12,18
+9,2024-03-19,UAlbany,,Home,Regular,W,N,20,11,20,9,29,42,0.476,32,0.762,21,15,10,16
+10,2024-03-23,Virginia,9,Away,Regular,W,N,15,14,15,10,25,30,0.5,22,0.733,13,16,11,21
+11,2024-03-27,Loyola,7,Home,Regular,W,N,16,13,16,3,19,38,0.421,26,0.684,17,10,12,12
+12,2024-03-30,Louisville,,Home,Regular,W,N,22,12,22,10,32,38,0.579,27,0.711,14,16,7,24
+13,2024-04-02,Cornell,,Away,Regular,W,N,17,4,17,3,20,38,0.447,26,0.684,11,19,6,20
+14,2024-04-06,Pittsburgh,,Home,Regular,W,N,16,7,16,7,23,34,0.471,23,0.676,12,14,10,19
+15,2024-04-13,Clemson,,Away,Regular,W,N,15,6,15,6,21,38,0.395,29,0.763,21,14,10,17
+16,2024-04-18,Boston College,6,Away,Regular,L,Y,10,11,10,4,14,26,0.385,16,0.615,7,15,8,14
+17,2024-04-23,Louisville,,Neutral,ACC Tournament,W,N,17,8,17,6,23,37,0.459,26,0.703,22,13,12,18
+18,2024-04-26,Virginia,,Neutral,ACC Tournament,W,N,19,4,19,4,23,33,0.576,29,0.879,12,11,10,22
+19,2024-04-28,Boston College,,Neutral,ACC Tournament,L,N,8,15,8,2,10,31,0.258,18,0.581,8,13,4,18
+20,2024-05-12,Stony Brook,,Home,NCAA Tournament,W,N,15,10,15,11,26,28,0.536,23,0.821,19,16,6,22
+21,2024-05-16,Yale,,Home,NCAA Tournament,W,N,19,9,19,12,31,35,0.543,28,0.8,15,12,6,22
+22,2024-05-24,Boston College,,Neutral,NCAA Tournament,L,N,7,10,7,4,11,28,0.25,19,0.679,12,17,9,15

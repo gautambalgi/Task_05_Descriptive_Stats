@@ -1,0 +1,9 @@
+# The assignment says not to commit the dataset itself.
+# Anyone can regenerate these locally by running:  python build_data.py
+data/*.csv
+
+# Common Python noise
+__pycache__/
+*.pyc
+.venv/
+.DS_Store

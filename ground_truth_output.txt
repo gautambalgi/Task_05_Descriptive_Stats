@@ -1,0 +1,211 @@
+
+======================================================================
+DATASET 1: GAME LOG  (data/wlax_2024_games.csv)
+======================================================================
+Shape: 22 rows, 23 columns
+
+Columns and detected types:
+  game_no              int64
+  date                 str
+  opponent             str
+  opp_rank             float64
+  home_away            str
+  event                str
+  result               str
+  overtime             str
+  goals_for            int64
+  goals_against        int64
+  goals                int64
+  assists              int64
+  points               int64
+  shots                int64
+  shot_pct             float64
+  sog                  int64
+  sog_pct              float64
+  ground_balls         int64
+  turnovers            int64
+  caused_turnovers     int64
+  draw_controls        int64
+  margin               int64
+  combined_score       int64
+
+Missing values per column:
+  opp_rank             13
+  (opp_rank is blank whenever the opponent was unranked)
+
+======================================================================
+Descriptive statistics: game log numeric columns
+======================================================================
+  goals_for             count= 22  mean=   15.23  min=   7.00  max=  22.00  std=   4.06  median=  15.50
+  goals_against         count= 22  mean=    9.68  min=   4.00  max=  18.00  std=   3.83  median=   9.50
+  margin                count= 22  mean=    5.55  min=  -7.00  max=  15.00  std=   6.35  median=   8.00
+  combined_score        count= 22  mean=   24.91  min=  17.00  max=  34.00  std=   4.70  median=  25.00
+  goals                 count= 22  mean=   15.23  min=   7.00  max=  22.00  std=   4.06  median=  15.50
+  assists               count= 22  mean=    6.82  min=   2.00  max=  13.00  std=   3.35  median=   6.50
+  points                count= 22  mean=   22.05  min=  10.00  max=  32.00  std=   6.63  median=  22.50
+  shots                 count= 22  mean=   32.55  min=  24.00  max=  42.00  std=   5.12  median=  32.50
+  shot_pct              count= 22  mean=    0.47  min=   0.25  max=   0.64  std=   0.10  median=   0.47
+  sog                   count= 22  mean=   23.68  min=  16.00  max=  32.00  std=   4.53  median=  24.50
+  sog_pct               count= 22  mean=    0.73  min=   0.58  max=   0.88  std=   0.08  median=   0.72
+  ground_balls          count= 22  mean=   14.86  min=   7.00  max=  22.00  std=   4.22  median=  14.00
+  turnovers             count= 22  mean=   14.36  min=  10.00  max=  19.00  std=   2.44  median=  14.00
+  caused_turnovers      count= 22  mean=    9.55  min=   4.00  max=  16.00  std=   2.76  median=  10.00
+  draw_controls         count= 22  mean=   17.45  min=  12.00  max=  24.00  std=   3.57  median=  18.00
+
+======================================================================
+Frequency counts: game log categorical columns
+======================================================================
+  home_away:
+    non-null values: 22
+    unique values:   3
+    most frequent:   Home (11 times)
+       Home             11
+       Away             7
+       Neutral          4
+
+  event:
+    non-null values: 22
+    unique values:   3
+    most frequent:   Regular (16 times)
+       Regular          16
+       ACC Tournament   3
+       NCAA Tournament  3
+
+  result:
+    non-null values: 22
+    unique values:   2
+    most frequent:   W (16 times)
+       W                16
+       L                6
+
+  overtime:
+    non-null values: 22
+    unique values:   2
+    most frequent:   N (19 times)
+       N                19
+       Y                3
+
+  opponent:
+    non-null values: 22
+    unique values:   17
+    most frequent:   Boston College (3 times)
+       Boston College   3
+       Stony Brook      2
+       Virginia         2
+       Louisville       2
+       Northwestern     1
+       Army             1
+       Maryland         1
+       Notre Dame       1
+       Duke             1
+       Virginia Tech    1
+       North Carolina   1
+       UAlbany          1
+       Loyola           1
+       Cornell          1
+       Pittsburgh       1
+       Clemson          1
+       Yale             1
+
+
+======================================================================
+DATASET 2: PLAYER TOTALS  (data/wlax_2024_players.csv)
+======================================================================
+Shape: 34 rows, 22 columns
+
+Missing values per column:
+  none
+
+======================================================================
+Descriptive statistics: player numeric columns
+======================================================================
+  gp                    count= 34  mean=   14.35  min=   1.00  max=  22.00  std=   7.80  median=  18.00
+  gs                    count= 34  mean=    7.76  min=   0.00  max=  22.00  std=  10.55  median=   0.00
+  goals                 count= 34  mean=    9.85  min=   0.00  max=  70.00  std=  18.48  median=   0.00
+  assists               count= 34  mean=    4.41  min=   0.00  max=  37.00  std=   8.63  median=   0.00
+  points                count= 34  mean=   14.26  min=   0.00  max=  92.00  std=  26.33  median=   1.00
+  shots                 count= 34  mean=   21.06  min=   0.00  max= 135.00  std=  36.70  median=   1.00
+  sog                   count= 34  mean=   15.32  min=   0.00  max= 102.00  std=  27.22  median=   1.00
+  gwg                   count= 34  mean=    0.47  min=   0.00  max=   4.00  std=   1.05  median=   0.00
+  ground_balls          count= 34  mean=    9.62  min=   0.00  max=  54.00  std=  13.65  median=   2.50
+  turnovers             count= 34  mean=    9.00  min=   0.00  max=  32.00  std=  10.09  median=   5.00
+  caused_turnovers      count= 34  mean=    6.18  min=   0.00  max=  45.00  std=  10.17  median=   1.00
+  draw_controls         count= 34  mean=   11.21  min=   0.00  max= 234.00  std=  40.72  median=   0.00
+  fouls                 count= 34  mean=    9.09  min=   0.00  max=  45.00  std=  12.94  median=   1.50
+
+======================================================================
+PHASE A ANSWER KEY: factual questions
+======================================================================
+Games played: 22
+Overall record: 16 wins, 6 losses
+
+Home record: 9 - 2
+Away record: 5 - 2
+Neutral record: 2 - 2
+
+Overtime games: 3  (record 0 - 3)
+  Overtime opponents: Maryland, Stony Brook, Boston College
+
+Total goals scored: 335
+Total goals allowed: 213
+Average goals scored per game: 15.23
+Average goals allowed per game: 9.68
+Average margin of victory in wins: 8.62
+Average margin in losses: -2.67
+
+Biggest win: vs North Carolina 20-5 (margin 15)
+Worst loss: vs Boston College 8-15 (margin -7)
+Highest combined score game: vs Louisville 22-12 (combined 34)
+
+Most goals: Emma Tyrrell (70)
+Most assists: Emma Ward (37)
+Most points: Emma Tyrrell (92)
+Most draw controls: Kate Mashewske (234)
+
+Top 5 scorers by points:
+  Emma Tyrrell          92 pts (70 g, 22 a) in 22 games
+  Olivia Adamson        83 pts (58 g, 25 a) in 22 games
+  Emma Ward             81 pts (44 g, 37 a) in 22 games
+  Natalie Smith         54 pts (44 g, 10 a) in 21 games
+  Payton Rowley         38 pts (23 g, 15 a) in 19 games
+
+======================================================================
+PHASE B ANSWER KEY: metrics for the coach question
+======================================================================
+Metric 1: was each loss an offense problem or a defense problem?
+Definition: compare each loss to the team's season averages.
+  Season average goals scored: 15.23
+  Season average goals allowed: 9.68
+
+  Loss vs Northwestern     15-18: offense below average; defense above average (leaky)
+  Loss vs Maryland         8-9: offense below average
+  Loss vs Stony Brook      12-13: offense below average; defense above average (leaky)
+  Loss vs Boston College   10-11: offense below average; defense above average (leaky)
+  Loss vs Boston College   8-15: offense below average; defense above average (leaky)
+  Loss vs Boston College   7-10: offense below average; defense above average (leaky)
+
+  Losses where offense was below its own average: 6 of 6
+  Losses where defense was leakier than average: 5 of 6
+
+  Read: in most losses the offense went quiet rather than the defense
+  collapsing. The scoring dropped well below its own normal level.
+  Three of the six losses were one-goal overtime games, which points at
+  finishing and possession in tight games rather than a broken defense.
+
+Metric 2: who is the game changer to build around?
+Definition: points per game among players who appeared in at least half
+the season (11 or more games) and scored at least 20 points. Draw
+controls are listed alongside because possession is decisive in lacrosse.
+
+  Emma Tyrrell         4.18 pts/game (92 pts in 22 gp, 6 draw controls)
+  Olivia Adamson       3.77 pts/game (83 pts in 22 gp, 6 draw controls)
+  Emma Ward            3.68 pts/game (81 pts in 22 gp, 0 draw controls)
+  Natalie Smith        2.57 pts/game (54 pts in 21 gp, 36 draw controls)
+  Payton Rowley        2.00 pts/game (38 pts in 19 gp, 0 draw controls)
+  Maddy Baxter         1.64 pts/game (36 pts in 22 gp, 14 draw controls)
+  Savannah Sweitzer    1.57 pts/game (33 pts in 21 gp, 0 draw controls)
+  Emma Muchnick        1.23 pts/game (27 pts in 22 gp, 20 draw controls)
+
+  Highest scoring rate: Emma Tyrrell at 4.18 points per game.
+  Emma Ward is worth a special look too: she led the team in assists (37),
+  so she is the main creator, not just a finisher.
